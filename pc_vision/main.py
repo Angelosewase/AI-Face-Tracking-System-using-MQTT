@@ -37,6 +37,8 @@ from pc_vision.movement_detector import MovementDetector
 from pc_vision.mqtt_publisher import MQTTPublisher
 
 
+import utils.transport
+import utils.session
 def main():
     # ── 1. Initialize face-lock system ──────────────────────────────
     system = FaceLockSystem(
